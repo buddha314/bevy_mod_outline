@@ -26,7 +26,7 @@ indexmap = "2"
 interpolation = { version = "0.3", optional = true }
 thiserror = "1.0"
 nonmax = "0.5"
-wgpu-types = "30"
+wgpu-types = "31"
 itertools = { version = "0.14", optional = true }
 
 [features]

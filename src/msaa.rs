@@ -102,6 +102,7 @@ pub(crate) fn prepare_outline_view_textures(
                     format: view_target.main_texture_format(),
                     usage: TextureUsages::RENDER_ATTACHMENT,
                     view_formats: &[],
+                    texture_binding_view_dimension: None,
                 },
             ))
         } else {
@@ -119,6 +120,7 @@ pub(crate) fn prepare_outline_view_textures(
                 format: TextureFormat::Depth32Float,
                 usage: TextureUsages::RENDER_ATTACHMENT,
                 view_formats: &[],
+                texture_binding_view_dimension: None,
             },
         );
 
@@ -205,6 +207,7 @@ pub(crate) fn prepare_msaa_extra_writeback_pipelines(
                 samples: resolved.0.samples(),
                 blend_state: None,
                 source_space: None,
+                display_color_space: None,
             };
 
             let pipeline = pipelines.specialize(&pipeline_cache, &blit_pipeline, key);

@@ -116,6 +116,7 @@ pub fn prepare_flood_textures(
             format: TextureFormat::Rg16Float,
             usage: TextureUsages::TEXTURE_BINDING | TextureUsages::RENDER_ATTACHMENT,
             view_formats: &[],
+            texture_binding_view_dimension: None,
         };
 
         let coverage = if msaa.samples() > 1 {
